@@ -7,7 +7,7 @@ Every terminal width uses the same four lines. Instead of switching layout modes
 ## What it shows
 
 ```text
-Opus 4.7 high | my-project | 🔀main (2⚠ ↑1) | ████▄░░░░░ 45%/200k
+Opus 5.5 high | my-project | 🔀main (2⚠ ↑1) | ████▄░░░░░ 45%/200k
 $1.24 | 7d $18.40
 📊5h 42% ↻2h15m · 7d 61% ↻3d12h | v2.1.120
 🧵Refactor auth middleware | 550e8400-e29b-41d4-a716-446655440000
